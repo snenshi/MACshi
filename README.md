@@ -16,5 +16,5 @@ Nicht zusammen mit Vorssaint laufen lassen. Die Batterie-Funktion nicht zusammen
 
 ## Lizenz
 
-MACshi basiert auf [Vorssaint](https://github.com/vorssaint/vorssaint-utils) 3.4.6 und steht unter der GPL-3.0. Es ist kein offizieller Vorssaint-Build. Der Quellcode liegt in der DMG im Ordner „Quellcode und Lizenz“.
+MACshi steht unter der GPL-3.0. Es ist kein offizieller Vorssaint-Build. Der Quellcode liegt in der DMG im Ordner „Quellcode und Lizenz“.
 
