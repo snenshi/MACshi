@@ -10,11 +10,9 @@
 
 <a href="https://buymeacoffee.com/denshi"><img src="bilder/kaffee.svg" height="42" alt="Buy me a coffee"></a>
 
-macOS 14 oder neuer · Mac mit Apple-Chip (M1 oder neuer) · kostenlos · 353 MB
+macOS 14 oder neuer · Apple-Chip (M1 oder neuer) · 353 MB · kostenlos
 
-[So installierst du MACshi](#installieren) · [Alle Versionen](https://github.com/snenshi/MACshi/releases)
-
-[Player](#musik-player) · [Web-Downloader](#web-downloader) · [Regeln](#sortier-regeln) · [Weitere Funktionen](#weitere-funktionen) · [Installieren](#installieren)
+[Player](#musik-player) · [Web-Downloader](#web-downloader) · [Regeln](#sortier-regeln) · [Weitere Funktionen](#weitere-funktionen) · [Installieren](#installieren) · [Alle Versionen](https://github.com/snenshi/MACshi/releases)
 
 <img src="bilder/player.png" width="900" alt="Der Musik-Player mit großen Covern">
 
