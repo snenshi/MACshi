@@ -6,11 +6,13 @@
 
 **Musik-Player, Downloader, Sortier-Regeln und viele weitere Werkzeuge in einer Mac-App.**
 
-[![MACshi herunterladen](https://img.shields.io/badge/MACshi_1.6.1-Herunterladen-9B51A0?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/snenshi/MACshi/releases)
+[![MACshi herunterladen](https://img.shields.io/badge/MACshi_1.6.1-Herunterladen-9B51A0?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/snenshi/MACshi/releases/download/v1.6.1/MACshi-1.6.1.dmg)
 
 <a href="https://buymeacoffee.com/denshi"><img src="bilder/kaffee.svg" height="42" alt="Buy me a coffee"></a>
 
-macOS 14 oder neuer · Mac mit Apple-Chip (M1 oder neuer) · kostenlos
+macOS 14 oder neuer · Mac mit Apple-Chip (M1 oder neuer) · kostenlos · 353 MB
+
+[So installierst du MACshi](#installieren) · [Alle Versionen](https://github.com/snenshi/MACshi/releases)
 
 [Player](#musik-player) · [Web-Downloader](#web-downloader) · [Regeln](#sortier-regeln) · [Weitere Funktionen](#weitere-funktionen) · [Installieren](#installieren)
 
@@ -78,7 +80,7 @@ Dazu kommen Zwischenablage-Verlauf, Bildschirmfotos, Bildschirmaufnahme, Lautst�
 
 ## Installieren
 
-1. **[MACshi herunterladen](https://github.com/snenshi/MACshi/releases)** und die DMG öffnen.
+1. **[MACshi herunterladen](https://github.com/snenshi/MACshi/releases/download/v1.6.1/MACshi-1.6.1.dmg)** und die DMG öffnen.
 2. MACshi auf den Ordner „Programme“ ziehen.
 3. MACshi öffnen und die Warnung von macOS schließen.
 4. Systemeinstellungen → „Datenschutz & Sicherheit“ → ganz unten **„Dennoch öffnen“**.
