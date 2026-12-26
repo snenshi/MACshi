@@ -6,7 +6,7 @@
 
 **Musik-Player, Downloader, Sortier-Regeln und viele weitere Werkzeuge in einer Mac-App.**
 
-[![MACshi herunterladen](https://img.shields.io/badge/MACshi_1.6.0-Herunterladen-9B51A0?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/snenshi/MACshi/releases)
+[![MACshi herunterladen](https://img.shields.io/badge/MACshi_1.6.1-Herunterladen-9B51A0?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/snenshi/MACshi/releases)
 
 macOS 14 oder neuer · Mac mit Apple-Chip (M1 oder neuer) · kostenlos
 
@@ -81,6 +81,8 @@ Dazu kommen Zwischenablage-Verlauf, Bildschirmfotos, Bildschirmaufnahme, Lautst�
 3. MACshi öffnen und die Warnung von macOS schließen.
 4. Systemeinstellungen → „Datenschutz & Sicherheit“ → ganz unten **„Dennoch öffnen“**.
 5. MACshi erscheint oben in der Menüleiste. Unter Einstellungen → „Funktionen“ wählst du, was du brauchst.
+
+Neue Versionen meldet MACshi danach selbst, installiert wird auf Klick.
 
 > [!NOTE]
 > Die Warnung kommt, weil die App nicht bei Apple beglaubigt ist.
