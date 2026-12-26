@@ -6,7 +6,7 @@
 
 **Musik-Player, Downloader, Sortier-Regeln und viele weitere Werkzeuge in einer Mac-App.**
 
-[![MACshi herunterladen](https://img.shields.io/badge/MACshi_1.6.0-Herunterladen-9B51A0?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/snenshi/MACshi/releases/latest)
+[![MACshi herunterladen](https://img.shields.io/badge/MACshi_1.6.0-Herunterladen-9B51A0?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/snenshi/MACshi/releases)
 
 macOS 14 oder neuer · Mac mit Apple-Chip (M1 oder neuer) · kostenlos
 
@@ -76,7 +76,7 @@ Dazu kommen Zwischenablage-Verlauf, Bildschirmfotos, Bildschirmaufnahme, Lautst�
 
 ## Installieren
 
-1. **[MACshi herunterladen](https://github.com/snenshi/MACshi/releases/latest)** und die DMG öffnen.
+1. **[MACshi herunterladen](https://github.com/snenshi/MACshi/releases)** und die DMG öffnen.
 2. MACshi auf den Ordner „Programme“ ziehen.
 3. MACshi öffnen und die Warnung von macOS schließen.
 4. Systemeinstellungen → „Datenschutz & Sicherheit“ → ganz unten **„Dennoch öffnen“**.
