@@ -86,10 +86,8 @@ Dazu kommen Zwischenablage-Verlauf, Bildschirmfotos, Bildschirmaufnahme, Lautst�
 > Die Warnung kommt, weil die App nicht bei Apple beglaubigt ist.
 
 > [!IMPORTANT]
-> MACshi nicht zusammen mit Vorssaint laufen lassen. Die Batterie-Funktion nicht zusammen mit anderen Ladebegrenzern wie AlDente nutzen.
+> MACshi nicht zusammen mit Vorssaint laufen lassen. Die Batterie-Funktion nicht zusammen mit anderen Ladebegrenzern nutzen.
 
 ## Lizenz
 
 MACshi steht unter der [GPL-3.0](LICENSE). Der Quellcode liegt in der DMG im Ordner „Quellcode und Lizenz“.
-
-<sub>Musik und Cover auf den Bildern: denshi, Nyntex, Lyran Dasz und Yatsu. Die Regeln sind Beispiele.</sub>
