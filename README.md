@@ -95,4 +95,4 @@ Dazu kommen Zwischenablage-Verlauf, Bildschirmfotos, Bildschirmaufnahme, Lautst�
 
 MACshi steht unter der [GPL-3.0](LICENSE). Der Quellcode liegt in der DMG im Ordner „Quellcode und Lizenz“.
 
-<sub>Alle Lieder, Cover und Dateien auf den Bildern sind erfundene Beispiele.</sub>
+<sub>Musik und Cover auf den Bildern: denshi, Nyntex, Lyran Dasz und Yatsu. Downloads und Regeln sind Beispiele.</sub>
