@@ -8,6 +8,8 @@
 
 [![MACshi herunterladen](https://img.shields.io/badge/MACshi_1.6.1-Herunterladen-9B51A0?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/snenshi/MACshi/releases)
 
+<a href="https://buymeacoffee.com/denshi"><img src="bilder/kaffee.svg" height="42" alt="Buy me a coffee"></a>
+
 macOS 14 oder neuer · Mac mit Apple-Chip (M1 oder neuer) · kostenlos
 
 [Player](#musik-player) · [Web-Downloader](#web-downloader) · [Regeln](#sortier-regeln) · [Weitere Funktionen](#weitere-funktionen) · [Installieren](#installieren)
