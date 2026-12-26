@@ -10,7 +10,7 @@
 
 macOS 14 oder neuer · Mac mit Apple-Chip (M1 oder neuer) · kostenlos
 
-[Player](#musik-player) · [Downloader](#downloader) · [Regeln](#sortier-regeln) · [Weitere Funktionen](#weitere-funktionen) · [Installieren](#installieren)
+[Player](#musik-player) · [Web-Downloader](#web-downloader) · [Regeln](#sortier-regeln) · [Weitere Funktionen](#weitere-funktionen) · [Installieren](#installieren)
 
 <img src="bilder/player.png" width="900" alt="Der Musik-Player mit großen Covern">
 
@@ -26,27 +26,24 @@ Spielt die Musik, die auf deinem Mac liegt. Du blätterst durch die Cover, der H
 
 <img src="bilder/player-mediathek.png" alt="Die Mediathek neben dem laufenden Lied">
 
-## Downloader
+## Web-Downloader
 
-Link einfügen, auswählen, laden. Funktioniert mit Dateien, Streams und Videos von über 1000 Seiten.
+Auf jedem Video im Browser erscheint oben rechts ein Knopf. Ein Klick, und MACshi lädt das Video.
 
-<img src="bilder/downloader.png" alt="Die Download-Liste mit laufenden und fertigen Downloads">
+<img src="bilder/web-downloader.jpg" alt="Ein YouTube-Video mit dem Laden-Knopf von MACshi oben rechts">
 
-<table>
-  <tr>
-    <td width="45%"><img src="bilder/downloader-auswahl.png" alt="Das Auswahlfenster mit Abschnitt, Qualität und Format"></td>
-    <td>
-      <h3>Vor dem Laden wählst du</h3>
-      <ul>
-        <li>nur einen Abschnitt oder das ganze Video</li>
-        <li>Video, nur Ton oder ohne Ton</li>
-        <li>Qualität und Format</li>
-        <li>auf Wunsch eine kleinere Datei</li>
-      </ul>
-      <p>Lade nur, was du laden darfst.</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+<img src="bilder/web-downloader-knopf.png" width="620" alt="Die beiden Knöpfe groß: links Bild-in-Bild, rechts Laden">
+<br>
+<sub>Links: Video als Bild-in-Bild zeigen · Rechts: Video laden</sub>
+</div>
+
+- Für Chrome, Brave, Edge, Arc, Vivaldi, Opera, Firefox und Safari
+- Funktioniert mit Videos von über 1000 Seiten, Streams und Dateien
+- Vor dem Laden wählst du Abschnitt, Qualität und Format, auf Wunsch nur den Ton
+- Einrichten: in MACshi auf der Seite „Downloader“ deinen Browser auswählen
+
+Lade nur, was du laden darfst.
 
 ## Sortier-Regeln
 
@@ -95,4 +92,4 @@ Dazu kommen Zwischenablage-Verlauf, Bildschirmfotos, Bildschirmaufnahme, Lautst�
 
 MACshi steht unter der [GPL-3.0](LICENSE). Der Quellcode liegt in der DMG im Ordner „Quellcode und Lizenz“.
 
-<sub>Musik und Cover auf den Bildern: denshi, Nyntex, Lyran Dasz und Yatsu. Downloads und Regeln sind Beispiele.</sub>
+<sub>Musik und Cover auf den Bildern: denshi, Nyntex, Lyran Dasz und Yatsu. Die Regeln sind Beispiele.</sub>
